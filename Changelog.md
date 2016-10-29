@@ -3,7 +3,7 @@
 
 ## Version 1.1.0-alpha.2
 * EasyDebianWebserver.sh will not create other scripts out of itself anymore.
-** sources.list will be downloaded and placed in /etc/apt/sources.list.
+ ** sources.list will be downloaded and placed in /etc/apt/sources.list.
 ** backup-daily.sh will be downloaded and placed in /home/$USER/backup/scripts.
 ** backup-weekly.sh will be downloaden and placed in /home/$USER/backup/scripts.
 
