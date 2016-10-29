@@ -1,4 +1,10 @@
 # Version 1.1
+## Version 1.1.0-alpha.4
+TODO:
+- HELP page in user accounts
+- replacement script of sshd_config
+- Extra scripts for adding users, replacing sshd_config and stuff in backup account 
+
 ## Version 1.1.0-alpha.3
 TODO:
 - cron.d
