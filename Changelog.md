@@ -17,7 +17,7 @@ TODO:
 * sources.list will be downloaded and placed in /etc/apt/sources.list.
 * backup-daily.sh will be downloaded and placed in /home/$USER/backup/scripts. Variables that were changed by the script in version 1.0 are now changed by sed.
 * backup-weekly.sh will be downloadef and placed in /home/$USER/backup/scripts. Variables that were changed by the script in version 1.0 are now changed by sed.
-*
+* Simplified the script that checks if Debian 8 Jessie runs and made it compatible with other Linux distro's like CentOS.
 
 ## Version 1.1.0-alpha.1
 * All scripts and files were structured better and the lay-out was made more readable.
