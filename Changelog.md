@@ -6,7 +6,8 @@ TODO:
 - Extra scripts for adding users, replacing sshd_config and stuff in backup account 
 
 ## Version 1.1.0-alpha.3
-* Made the script compatible with both Debian 8 Jessie and Debian 9 Stretch.
+* Made made the EasyDebianWebserver script compatible with both Debian 8 Jessie and Debian 9 Stretch.
+* Made the part that checks OS version a lot simpler.
 
 TODO:
 - cron.d
