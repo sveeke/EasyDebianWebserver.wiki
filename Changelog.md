@@ -4,16 +4,18 @@ TODO:
 - HELP page in user accounts
 - replacement script of sshd_config
 - Extra scripts for adding users, replacing sshd_config and stuff in backup account 
+- cron.d
+- combine databases and files in backupscript
 
 ## Version 1.1.0-alpha.3
 * Made made the EasyDebianWebserver script compatible with both Debian 8 Jessie and Debian 9 Stretch.
 * Made the part that checks OS version a lot simpler.
+* Add sudo users to sudoers.d folder instead of sudoers file.
+* User account changed to backup account without SSH-key (so only local account).
+* Adding additional user accounts is optional.
 
 TODO:
-- cron.d
-- sudoers.d
 - user account + backup account
-- combine databases and files in backupscript
 
 ## Version 1.1.0-alpha.2
 * EasyDebianWebserver.sh will not create other scripts out of itself anymore.
