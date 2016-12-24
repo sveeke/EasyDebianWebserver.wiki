@@ -4,13 +4,15 @@ TODO: n/a
 
 ## Version 1.1.0-alpha.4
 *24-12-2016*
-* placeholder
+* An optional user account can be created within the script.
 TODO:
 - HELP page in user accounts
 - replacement script of sshd_config
 - Extra scripts for adding users, replacing sshd_config and stuff in backup account 
-- combine databases and files in backupscript
-- Add user account within script
+- combine databases and files in backupscript (not sure)
+- Some handy scripts will now also be downloaded to /home/backup-account/EasyDebianWebserver.
+- readme in same location
+- Changed file locations
 
 ## Version 1.1.0-alpha.3
 *22-12-2016*
