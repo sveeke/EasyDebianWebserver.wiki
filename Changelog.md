@@ -2,6 +2,7 @@
 ## Version 1.1.0-beta.1
 TODO:
 - List on wiki with all file locations of files linked to this script.
+- Explanation of backup mechanisms.
 - List on wiki with everything that the scripts does.
 
 ## Version 1.1.0-alpha.4
