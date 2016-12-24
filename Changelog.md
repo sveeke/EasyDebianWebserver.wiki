@@ -7,7 +7,6 @@ TODO:
 - HELP page in user accounts
 - replacement script of sshd_config
 - Extra scripts for adding users, replacing sshd_config and stuff in backup account 
-- cron.d
 - combine databases and files in backupscript
 
 ## Version 1.1.0-alpha.3
@@ -17,6 +16,7 @@ TODO:
 * Add sudo users to sudoers.d folder instead of sudoers file.
 * User account changed to backup account without SSH-key (so only local account).
 * Adding additional user accounts is optional.
+* Add cronjobs to /etc/cron.d instead of crontab.
 
 TODO:
 - user account + backup account
