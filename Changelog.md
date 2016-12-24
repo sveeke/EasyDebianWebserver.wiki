@@ -1,6 +1,8 @@
 # Version 1.1
 ## Version 1.1.0-beta.1
-TODO: n/a
+TODO:
+- List on wiki with all file locations of files linked to this script.
+- List on wiki with everything that the scripts does.
 
 ## Version 1.1.0-alpha.4
 *24-12-2016*
