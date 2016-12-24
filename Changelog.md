@@ -3,8 +3,8 @@
 TODO: n/a
 
 ## Version 1.1.0-alpha.4
-* 24-12-2016*
-* 
+*24-12-2016*
+* placeholder
 TODO:
 - HELP page in user accounts
 - replacement script of sshd_config
