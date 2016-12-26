@@ -9,6 +9,7 @@ TODO:
 - Some handy scripts will now also be downloaded to /home/backup-account/EasyDebianWebserver.
 - readme in same location
 - Example apache2 vhost file
+- Apache config script
 
 ## Version 1.1.0-alpha.4
 *25-12-2016*
