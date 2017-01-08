@@ -22,17 +22,16 @@ You can deploy your website! Below are some steps to help you on your way.
     A domain.tld server-ip TTL=3600  
     A www.domain.tld server-ip TTL=3600
 4. Create an apache configuration file (```nano /etc/apache2/sites-available/website.conf```) with the following content:  
-   
-   ```<VirtualHost *:80>```  
-      ```ServerName www.domain.tld```  
-      ```ServerAlias domain.tld```  
-      ```ServerAdmin mail@yourdomain.tld```  
-      ```DocumentRoot /var/www/html/website```  
 
-      ```ErrorLog ${APACHE_LOG_DIR}/error.log```  
-      ```CustomLog ${APACHE_LOG_DIR}/access.log combined```
-   ```</VirtualHost>```
+`<VirtualHost *:80>`<br>
+`ServerName www.domain.tld`<br>
+`ServerAlias domain.tld`<br>
+`ServerAdmin mail@yourdomain.tld`<br>
+`DocumentRoot /var/www/html/website`<br>
 
+`ErrorLog ${APACHE_LOG_DIR}/error.log`<br>
+`CustomLog ${APACHE_LOG_DIR}/access.log combined`<br>
+`</VirtualHost>`
 
 5. Add certificates to the website (```certbot --apache```) and choose secure automated setup.
 6. Activate both the configurations (```a2ensite /etc/apache2/sites-available/website*```).
