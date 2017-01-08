@@ -31,6 +31,8 @@ You can deploy your website! Below are some steps to help you on your way.
 
       ```ErrorLog ${APACHE_LOG_DIR}/error.log```  
       ```CustomLog ${APACHE_LOG_DIR}/access.log combined```
+   ```</VirtualHost>```
+
 
 5. Add certificates to the website (```certbot --apache```) and choose secure automated setup.
 6. Activate both the configurations (```a2ensite /etc/apache2/sites-available/website*```).
