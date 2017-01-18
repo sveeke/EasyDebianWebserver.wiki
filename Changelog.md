@@ -14,7 +14,7 @@ TODO:
 
 ## Version 1.1.0-alpha.5
 *18-01-2017*
-* Added --no-check-certificate to wget's before software is installed because some Debian (cloud)images don't have the ca-certificates package installed by default. Also ca-certificates is now installed together with the other packages.
+* Added --no-check-certificate to wgets before software is installed because some Debian (cloud)images don't have the ca-certificates package installed by default. Also ca-certificates is now installed together with the other packages.
 * Choosing 'backup' as backup user account name will now give a warning.
 * Different backups are now more easily recognizable because of new file names (i.e. backup-sql-(date) instead of backup-(date)).
 * Lots of small fixes
