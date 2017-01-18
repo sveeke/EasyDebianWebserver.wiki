@@ -10,16 +10,22 @@ TODO:
 - readme in same location
 - Example apache2 vhost file
 - Apache config script
+- combine databases and files in backupscript (not sure)
+
+## Version 1.1.0-alpha.5
+*18-01-2017*
+* Added --no-check-certificate to wget's before software is installed because some Debian (cloud)images don't have the ca-certificates package installed by default. Also ca-certificates is now installed together with the other packages.
+* Choosing 'backup' as backup user account name will now give a warning.
+* Different backups are now more easily recognizable because of new file names (i.e. backup-sql-(date) instead of backup-(date)).
+* Lots of small fixes
+
+TODO
+- replacement script of sshd_config
 
 ## Version 1.1.0-alpha.4
 *25-12-2016*
 * An optional user account can be created within the script.
 * Changed file locations
-TODO:
-- replacement script of sshd_config
-- combine databases and files in backupscript (not sure)
-
-
 
 ## Version 1.1.0-alpha.3
 *22-12-2016*
