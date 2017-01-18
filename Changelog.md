@@ -11,6 +11,7 @@ TODO:
 - Example apache2 vhost file
 - Apache config script
 - combine databases and files in backupscript (not sure)
+- replacement script of sshd_config
 
 ## Version 1.1.0-alpha.5
 *18-01-2017*
@@ -18,9 +19,6 @@ TODO:
 * Choosing 'backup' as backup user account name will now give a warning.
 * Different backups are now more easily recognizable because of new file names (i.e. backup-sql-(date) instead of backup-(date)).
 * Lots of small fixes
-
-TODO
-- replacement script of sshd_config
 
 ## Version 1.1.0-alpha.4
 *25-12-2016*
