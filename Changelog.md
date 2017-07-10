@@ -1,5 +1,5 @@
 # Version 1.1
-## Version 1.1.0-beta.1
+## Version 1.1.0-RELEASE
 TODO:
 - List on wiki with all file locations of files linked to this script.
 - Explanation of backup mechanisms.
@@ -13,19 +13,33 @@ TODO:
 - combine databases and files in backupscript (not sure)
 - replacement script of sshd_config
 
-## Version 1.1.0-alpha.5
+## Version 1.1.0-BETA.1
+*11-07-2017*
+* Replaced the help text in the end of the script with more to the point and usefull information.
+* Fixed a couple of bugs that were introduced in 1.1.0-alpha.6.
+* Fixed a lot of little things in the language, grammar and consistency.
+* Ready for testing in different images of Debian 8 and 9.
+
+## Version 1.1.0-ALPHA.6
+*10-07-2017*
+* Replaced all tabs with four spaces for consistency and GitHub.
+* Replaces all white space with spaces for consistency and GitHub.
+* Added unattended hardening of MariaDB/MySQL.
+* Removed a lot of redundant/useless chowns, chmods and mkdirs to make the script more efficient.
+
+## Version 1.1.0-ALPHA.5
 *18-01-2017*
 * Added --no-check-certificate to wgets before software is installed because some Debian (cloud)images don't have the ca-certificates package installed by default. Also ca-certificates is now installed together with the other packages.
 * Choosing 'backup' as backup user account name will now give a warning.
 * Different backups are now more easily recognizable because of new file names (i.e. backup-sql-(date) instead of backup-(date)).
 * Lots of small fixes
 
-## Version 1.1.0-alpha.4
+## Version 1.1.0-ALPHA.4
 *25-12-2016*
 * An optional user account can be created within the script.
 * Changed file locations
 
-## Version 1.1.0-alpha.3
+## Version 1.1.0-ALPHA.3
 *22-12-2016*
 * Made made the EasyDebianWebserver script compatible with both Debian 8 Jessie and Debian 9 Stretch.
 * Made the part that checks OS version a lot simpler.
@@ -34,7 +48,7 @@ TODO:
 * Adding additional user accounts is optional.
 * Add cronjobs to /etc/cron.d instead of crontab.
 
-## Version 1.1.0-alpha.2
+## Version 1.1.0-ALPHA.2
 *31-10-2016*
 * EasyDebianWebserver.sh will not create other scripts out of itself anymore.
 * sources.list will be downloaded and placed in /etc/apt/sources.list.
@@ -42,7 +56,7 @@ TODO:
 * backup-weekly.sh will be downloadef and placed in /home/$USER/backup/scripts. Variables that were changed by the script in version 1.0 are now changed by sed.
 * Simplified the script that checks if Debian 8 Jessie runs and made it compatible with other Linux distro's like CentOS.
 
-## Version 1.1.0-alpha.1 
+## Version 1.1.0-ALPHA.1 
 *25-10-2016*
 * All scripts and files were structured better and the lay-out was made more readable.
 
