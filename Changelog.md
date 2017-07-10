@@ -12,6 +12,8 @@ TODO:
 - Apache config script
 - combine databases and files in backupscript (not sure)
 - replacement script of sshd_config
+- Use systemctl in backup scripts
+- Lower default amount of backups in daily script (perhaps 6 or 7?)
 
 ## Version 1.1.0-BETA.1
 *11-07-2017*
