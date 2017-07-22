@@ -5,7 +5,7 @@ TODO:
 - Explanation of backup mechanisms.
 - List on wiki with everything that the scripts does.
 - HELP page in user accounts
-- Extra scripts for adding users, replacing sshd_config and stuff in backup account 
+- Extra scripts for adding users (with explanation and stuff), replacing sshd_config and stuff in backup account
 - Some handy scripts will now also be downloaded to /home/backup-account/EasyDebianWebserver.
 - readme in same location
 - Example apache2 vhost file
@@ -14,6 +14,13 @@ TODO:
 - replacement script of sshd_config
 - Use systemctl in backup scripts
 - Lower default amount of backups in daily script (perhaps 6 or 7?)
+
+## Version 1.1.0-BETA.2
+*22-07-2017*
+* Removed most of the 'done' notifiers, since they were useless from a functional perspective.
+* Removed some sleeps.
+* Changed copyright to 2016-2017.
+* Made a huge improvement in the shellcheck tool: moest of the errors/issues are fixed.
 
 ## Version 1.1.0-BETA.1
 *11-07-2017*
