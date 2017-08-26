@@ -15,6 +15,22 @@ TODO:
 - Use systemctl in backup scripts
 - Lower default amount of backups in daily script (perhaps 6 or 7?)
 
+## Version 1.1.0-BETA.3
+*26-08-2017*
+* Replaced apt-get with apt.
+* Added security.conf based on OWASP best practices.
+* Added hardened options-ssl-apache.conf.
+* Replaced deprecated httpredir with deb.debian.org in sources.lists.
+* Added dnsutils to installed applications.
+* Replaced service commands with systemctl commands.
+* Fixed bug in backup cronjobs (user was missing).
+* Fixed a few typo's and inconsistencies.
+* Added automatic replacement of security.conf.
+* Added automatic replacement of options-ssl-apache.conf.
+* Added optional automatic hardening of SSH.
+* PHP and MYSQL are now optional.
+* Improved lots of small stuff.
+
 ## Version 1.1.0-BETA.2
 *22-07-2017*
 * Removed most of the 'done' notifiers, since they were useless from a functional perspective.
