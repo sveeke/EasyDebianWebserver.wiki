@@ -68,7 +68,19 @@ Quite a lot happens here.
 * The http header `X-Permitted-Cross-Domain-Policies` is set to `none`.
 * The apache modules rewrite, actions, ssl, headers are actived.
 * The apache configuration security.conf is activated.
-* 
+* The `SSLProtocol` in `/etc/letsencrypt/options-ssl-apache.conf` is changed to `all -SSLv2 -SSLv3 -TLSv1`.
+* The `SSLCipherSuite` in `/etc/letsencrypt/options-ssl-apache.conf` won't accept the `3DES` cipher anymore.
 
-* ff
-** ff
+### Harden MySQL
+This only works on Debian 9. It does the same thing as `mysql_secure_installation` that is being installed automatically. It:
+
+* Sets the password for the MySQL root account.
+* Disallows remote root login to MySQL.
+* Removes the anonymous users.
+* Removes test databases and the access to them.
+* Flushes all privileges.
+
+### Configure automatic backup
+More information on the automatic backup can be found on the home page of this wiki. In short, a cronjob in `/etc/cron.d/automated-backup` will run the backup script in `/home/[backup-user]/backup/` every day at 4.00. The backups are placed in `/home/[backup-user]/backup/files` and `/home/[backup-user]/backup/databases`.
+
+That's most of it!
