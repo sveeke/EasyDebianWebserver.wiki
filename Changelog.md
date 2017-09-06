@@ -1,16 +1,13 @@
 # Version 1.1
-## Version 1.1.0-RELEASE
-TODO:
+## Version 1.1.X-RELEASE
+Todo/roadmap:
 - List on wiki with all file locations of files linked to this script.
-- Explanation of backup mechanisms.
-- List on wiki with everything that the scripts does.
 - HELP page in user accounts
 - Extra scripts for adding users (with explanation and stuff), replacing sshd_config and stuff in backup account
 - Some handy scripts will now also be downloaded to /home/backup-account/EasyDebianWebserver.
 - readme in same location
 - Example apache2 vhost file
 - Apache config script
-- combine databases and files in backupscript (not sure)
 
 ## Version 1.1.2-RELEASE
 *7-9-2017*
