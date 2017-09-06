@@ -11,9 +11,23 @@ TODO:
 - Example apache2 vhost file
 - Apache config script
 - combine databases and files in backupscript (not sure)
-- replacement script of sshd_config
-- Use systemctl in backup scripts
-- Lower default amount of backups in daily script (perhaps 6 or 7?)
+
+## Version 1.1.2-RELEASE
+*7-9-2017*
+* Added inetutils-traceroute to package list that will be installed.
+* Changed default of HARDEN_SSL from 'yes' to 'no' till my sshd_config is better.
+
+## Version 1.1.1-RELEASE
+*28-08-2017*
+* Fixed missing space.
+* Fixed quite restrictive security header.
+
+## Version 1.1.0-RELEASE
+*26-08-2017*
+* Pushed release-1.1 branch to master.
+* Replaced all links in script to new repository.
+* Modified all resources to RELEASE.
+* 
 
 ## Version 1.1.0-BETA.3
 *26-08-2017*
