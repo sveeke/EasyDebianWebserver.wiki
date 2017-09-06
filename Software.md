@@ -10,6 +10,7 @@ Only `stretch main` is being used in `/etc/apt/sources.list`.
 * sysstat
 * curl
 * dnsutils
+* inetutils-traceroute
 * apache2
 * python-certbot-apache
 * php7.0 (optional)
@@ -30,6 +31,7 @@ Only `jessie main` is being used in `/etc/apt/sources.list`. Also, jessie-backpo
 * sysstat
 * curl
 * dnsutils
+* inetutils-traceroute
 * apache2
 * python-certbot-apache
 * php5.0 (optional)
