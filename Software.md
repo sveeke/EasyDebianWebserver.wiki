@@ -22,7 +22,7 @@ Only `stretch main` is being used in `/etc/apt/sources.list`.
 * mariadb-server (optional)
 
 # Debian 8 Jessie
-Only `jessie main` is being used in `/etc/apt/sources.list`. Also, jessie-backports is active because of certbot.
+`jessie main` is being used in `/etc/apt/sources.list`. Also, `jessie-backports` is active because of certbot.
 * apt-transport-https
 * unattended-upgrades
 * ntp
