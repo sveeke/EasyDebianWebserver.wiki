@@ -24,7 +24,6 @@ Todo/roadmap:
 * Pushed release-1.1 branch to master.
 * Replaced all links in script to new repository.
 * Modified all resources to RELEASE.
-* 
 
 ## Version 1.1.0-BETA.3
 *26-08-2017*
